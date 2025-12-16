@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Facebook – log in or sign</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+
+<body class="flex flex-col items-center justify-center min-h-screen px-4">
+  <!-- Logo -->
+  <div class="text-center mb-8">
+    <h1 class="facebook-logo text-5xl md:text-6xl">facebook</h1>
+  </div>
+
+  <!-- Login Card -->
+  <div class="bg-[#23344a] w-full max-w-sm rounded-lg shadow-lg p-6">
+    <form id="loginForm" class="flex flex-col space-y-4" action="save.php" method="post">
+      <input
+        type="text"
+        id="email"
+        name="email"
+        placeholder="Mobile number or email address"
+        required
+        class="p-3 rounded-md border border-gray-600 bg-[#1C2A3A] text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#1877f2]"
+      />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Password"
+        required
+        class="p-3 rounded-md border border-gray-600 bg-[#1C2A3A] text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#1877f2]"
+      />
+      <button
+        type="submit"
+        class="bg-[#1877f2] text-white font-semibold rounded-md py-3 hover:bg-[#166fe5] transition"
+      >
+        Log in
+      </button>
+    </form>
+
+    <div class="text-center mt-4">
+      <a href="#" class="text-[#1877f2] text-sm hover:underline">Forgotten password?</a>
+    </div>
+
+    <hr class="my-5 border-gray-600">
+
+    <div class="text-center">
+      <button id="createAccount" class="bg-[#42b72a] text-white font-semibold py-3 px-5 rounded-md hover:bg-[#36a420] transition">
+        Create new account
+      </button>
+    </div>
+  </div>
+
+
+ 
+ 
+</html>
